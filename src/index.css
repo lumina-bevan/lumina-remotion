@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+/* Import Lumina design tokens */
+:root {
+  --background: #0d0d0d;
+  --surface: #1a1a1a;
+  --surface-hover: #252525;
+
+  --primary: #bf8117;
+  --primary-light: #e9c06e;
+  --primary-dark: #744000;
+
+  --accent: #f59e0b;
+  --accent-dim: #b45309;
+
+  --text-primary: #e5e5e5;
+  --text-secondary: #a0a0a0;
+  --text-muted: #666;
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+}

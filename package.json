@@ -1,0 +1,33 @@
+{
+  "name": "lumina-remotion",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render LuminaShowcase out/lumina-showcase.mp4",
+    "render:intro": "remotion render Intro out/intro.mp4",
+    "render:architecture": "remotion render Architecture out/architecture.mp4",
+    "render:features": "remotion render Features out/features.mp4",
+    "render:dataflow": "remotion render DataFlow out/dataflow.mp4",
+    "render:outro": "remotion render Outro out/outro.mp4",
+    "build": "remotion bundle"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@remotion/cli": "^4.0.416",
+    "@remotion/player": "^4.0.416",
+    "@types/react": "^19.2.10",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.416",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@remotion/tailwind-v4": "^4.0.416",
+    "@tailwindcss/postcss": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
